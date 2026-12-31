@@ -120,11 +120,12 @@ function cleanClassDescription(raw = '') {
   const cleaned = raw
     .replace(/\*{2,}[^*]+\*{2,}/g, ' ')
     .replace(/[\r\n]+/g, ' ')
+    .replace(/\.{2,}/g, '.')
     .replace(/\s+/g, ' ')
     .trim();
   if (!cleaned) return 'Open for registration on harfordmusicandarts.com.';
   if (cleaned.length <= 135) return cleaned;
-  const cut = cleaned.slice(0, 132).replace(/\s+\S*$/, '');
+  const cut = cleaned.slice(0, 132).replace(/\s+\S*$/, '').replace(/[.,;:\-–—]+$/, '');
   return `${cut}…`;
 }
 

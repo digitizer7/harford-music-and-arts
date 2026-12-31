@@ -773,7 +773,7 @@ a {
 
 .enroll-card {
   display: grid;
-  grid-template-columns: 112px minmax(0, 1fr);
+  grid-template-columns: 128px minmax(0, 1fr);
   gap: 16px;
   align-items: center;
   padding: 16px;
@@ -793,7 +793,7 @@ a {
 .enroll-thumb {
   border-radius: var(--radius-sm);
   overflow: hidden;
-  aspect-ratio: 4 / 3;
+  aspect-ratio: 16 / 10;
   background: var(--tint);
 }
 
@@ -1102,9 +1102,13 @@ a {
   }
 
   .enroll-card {
-    grid-template-columns: 84px minmax(0, 1fr);
+    grid-template-columns: 1fr;
     gap: 12px;
-    padding: 12px;
+    padding: 14px;
+  }
+
+  .enroll-thumb {
+    aspect-ratio: 16 / 9;
   }
 
   .newsletter-card {
