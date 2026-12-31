@@ -546,6 +546,16 @@ a {
   padding: 26px 24px;
 }
 
+.impact-tag {
+  font-family: var(--font-heading);
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--slate-subtle);
+  margin-bottom: 6px;
+}
+
 .impact-amount {
   font-family: var(--font-heading);
   font-size: 2rem;
@@ -553,6 +563,13 @@ a {
   color: var(--lime);
   line-height: 1.1;
   margin-bottom: 10px;
+}
+
+.impact-footnote {
+  margin-top: 18px;
+  text-align: center;
+  font-size: 0.88rem;
+  color: var(--slate-subtle);
 }
 
 .navy-card-title {
