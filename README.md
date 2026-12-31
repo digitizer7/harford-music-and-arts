@@ -14,8 +14,14 @@ Static introductory website for **Harford Music & Arts**, an active **501(c)(3) 
 - `assets/` — Transparent HMAA logo and official stage/program/event photography
 - `_headers` — Security and caching headers for Cloudflare Pages
 
-## Local Preview
+## Automatic Sync from `harfordmusicandarts.com`
+- `scripts/sync-from-dotcom.mjs` fetches live upcoming shows & fundraisers from `/hmaaevents` (using Schema.org `Event` JSON-LD) and currently open plays, musicals, and clubs from `/classes`, then updates `data/live-feed.json` and `index.html`.
+- `.github/workflows/sync-dotcom.yml` runs automatically every day at **6:00 AM EST / 7:00 AM EDT** (`11:00 UTC`) and can also be triggered on demand from the **Actions** tab (**Sync Plays & Shows from harfordmusicandarts.com → Run workflow**).
+- Whenever new shows or plays are detected and committed to `main`, **Cloudflare Pages** automatically redeploys `https://harfordmusicandarts.org`.
+
+## Local Preview & Manual Sync
 ```bash
+node scripts/sync-from-dotcom.mjs
 python3 -m http.server 8080
 ```
 Open `http://localhost:8080` in your browser.

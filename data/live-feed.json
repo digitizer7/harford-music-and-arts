@@ -1,0 +1,79 @@
+{
+  "source": "https://www.harfordmusicandarts.com",
+  "shows": [
+    {
+      "title": "Open Mic Night Fundraiser",
+      "schedule": "Jan 8, 2027 · 7:00 PM · Fundraiser",
+      "firstStartDate": "2027-01-08T19:00:00-05:00",
+      "venue": "The Warehouse Theater @ E Street Dance",
+      "description": "Live community fundraiser at The Warehouse Theater @ E Street Dance supporting Harford Music & Arts 501(c)(3) youth programs and scholarships.",
+      "image": "https://static.wixstatic.com/media/78cdf2_02b3bb2b5e2d451e8e27ab5c40a487bc~mv2.jpg/v1/fill/w_1920,h_1080,al_c,q_90/78cdf2_02b3bb2b5e2d451e8e27ab5c40a487bc~mv2.jpg",
+      "url": "https://www.harfordmusicandarts.com/event-details-registration/open-mic-night-fundraiser-2",
+      "showtimesCount": 1
+    },
+    {
+      "title": "Just Another High School Play (with Superheroes in Therapy)",
+      "schedule": "Jan 9, 2027 · 2:00 PM & 6:00 PM",
+      "firstStartDate": "2027-01-09T14:00:00-05:00",
+      "venue": "The Warehouse Theater @ E Street",
+      "description": "Our Senior Homeschool show with an opening act from our Junior Homeschoolers!",
+      "image": "https://static.wixstatic.com/media/78cdf2_c8fc2d7e1a8445879dd493023ec00888~mv2.png/v1/fill/w_1672,h_941,al_c/78cdf2_c8fc2d7e1a8445879dd493023ec00888~mv2.png",
+      "url": "https://www.harfordmusicandarts.com/hmaaevents",
+      "showtimesCount": 2
+    },
+    {
+      "title": "Clue: High School Edition",
+      "schedule": "Jan 22–23, 2027 · 3 Performances",
+      "firstStartDate": "2027-01-22T19:00:00-05:00",
+      "venue": "The Warehouse Theater @ E Street",
+      "description": "Live performance at The Warehouse Theater @ E Street. Reserve your seats online through harfordmusicandarts.com.",
+      "image": "https://static.wixstatic.com/media/78cdf2_7a9168ca98824b878d5c9ed5b621d221~mv2.jpg/v1/fill/w_1920,h_1005,al_c,q_85/78cdf2_7a9168ca98824b878d5c9ed5b621d221~mv2.jpg",
+      "url": "https://www.harfordmusicandarts.com/hmaaevents",
+      "showtimesCount": 3
+    }
+  ],
+  "enrollments": [
+    {
+      "title": "The Lightning Thief - Full Musical",
+      "description": "This musical is for grades 8-12, NO EXCEPTIONS AT ALL. Limited to the first 21 registrations. Rehearsals: Most Tuesdays and…",
+      "image": "https://static.wixstatic.com/media/78cdf2_d863732fd20e46b88b7ee87b83d48076~mv2.jpeg/v1/fit/w_450,h_316,al_c,q_80/78cdf2_d863732fd20e46b88b7ee87b83d48076~mv2.jpeg",
+      "url": "https://www.harfordmusicandarts.com/service-page/the-lightning-thief-full-musical"
+    },
+    {
+      "title": "The Lightning Thief - Youth Edition",
+      "description": "This musical is for grades 4-7, NO EXCEPTIONS AT ALL. Limited to the first 21 registrations. This is a one-act adaptation of the…",
+      "image": "https://static.wixstatic.com/media/78cdf2_b94d7e03b2ed412bb53031526e00c503~mv2.jpg/v1/fit/w_1520,h_1070,al_c,q_85/78cdf2_b94d7e03b2ed412bb53031526e00c503~mv2.jpg",
+      "url": "https://www.harfordmusicandarts.com/service-page/the-lightning-thief-youth-edition"
+    },
+    {
+      "title": "The Jungle Book Kids",
+      "description": "This musical is for grades 1-5. All experience levels welcome. Limited to the first 30 registrations. For this age group, we will…",
+      "image": "https://static.wixstatic.com/media/78cdf2_ce7dfee6bb294a1cac1e565c03409b77~mv2.jpg/v1/fit/w_920,h_430,al_c,q_85/78cdf2_ce7dfee6bb294a1cac1e565c03409b77~mv2.jpg",
+      "url": "https://www.harfordmusicandarts.com/service-page/the-jungle-book-kids"
+    },
+    {
+      "title": "Improv Club Session 7",
+      "description": "This club is for students in middle or high school. All experience levels welcome. Limited to 12 registrations. Improvisation is…",
+      "image": "https://static.wixstatic.com/media/78cdf2_c045e7e19873412fa080629f275cc553~mv2.jpg/v1/fit/w_1080,h_1080,al_c,q_85/78cdf2_c045e7e19873412fa080629f275cc553~mv2.jpg",
+      "url": "https://www.harfordmusicandarts.com/service-page/improv-club-session-7"
+    },
+    {
+      "title": "A Wrinkle In Time",
+      "description": "Limited cast for grades 4-12, intended for intermediate to advanced actors. Limited to the first 25 registrations. This production…",
+      "image": "https://static.wixstatic.com/media/78cdf2_3e80a21ebc5c42479429b0267120c64e~mv2.png/v1/fit/w_1672,h_941,al_c/78cdf2_3e80a21ebc5c42479429b0267120c64e~mv2.png",
+      "url": "https://www.harfordmusicandarts.com/service-page/a-wrinkle-in-time"
+    },
+    {
+      "title": "Junior Theater Production - Spring 2027",
+      "description": "Who is this for? 3rd - 12th Graders who are ready for an introduction to productions. Students should be beginner to intermediate…",
+      "image": "https://static.wixstatic.com/media/78cdf2_1231f922775e494799d26d6ed35a722d~mv2.jpg/v1/fit/w_1200,h_628,al_c,q_85/78cdf2_1231f922775e494799d26d6ed35a722d~mv2.jpg",
+      "url": "https://www.harfordmusicandarts.com/service-page/junior-theater-production-spring-2027"
+    },
+    {
+      "title": "Little Theater Troupe - Spring 2027",
+      "description": "Who is this for? Homeschool Kindergarten - 2nd Graders Kids will learn the basics of acting, theater, and movement through fun…",
+      "image": "https://static.wixstatic.com/media/78cdf2_4112edfa51ab48d284a5003bccaee0df~mv2.jpg/v1/fit/w_1200,h_628,al_c,q_85/78cdf2_4112edfa51ab48d284a5003bccaee0df~mv2.jpg",
+      "url": "https://www.harfordmusicandarts.com/service-page/little-theater-troupe-spring-2027"
+    }
+  ]
+}
