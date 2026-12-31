@@ -116,17 +116,77 @@ function formatEventSchedule(group) {
   return `${range} · ${sorted.length} Performances`;
 }
 
+function extractAudienceBadge(raw = '') {
+  const text = raw.replace(/\*{2,}[^*]+\*{2,}/g, ' ').replace(/\s+/g, ' ');
+  const hsK = text.match(/homeschool\s+kindergarten\s*[-–—]\s*(\d+)(?:st|nd|rd|th)?\s*graders?/i);
+  if (hsK) return `Homeschool K–${hsK[1]}`;
+  const grades = text.match(/grades?\s*(\d+|K)\s*[-–—]\s*(\d+)/i);
+  if (grades) return `Grades ${grades[1].toUpperCase()}–${grades[2]}`;
+  const ordinal = text.match(/(\d+)(?:st|nd|rd|th)\s*[-–—]\s*(\d+)(?:st|nd|rd|th)\s*graders?/i);
+  if (ordinal) return `Grades ${ordinal[1]}–${ordinal[2]}`;
+  if (/middle\s+(?:or|and|&)\s+high\s+school/i.test(text)) return 'Middle & High School';
+  return 'Now Enrolling';
+}
+
 function cleanClassDescription(raw = '') {
-  const cleaned = raw
-    .replace(/\*{2,}[^*]+\*{2,}/g, ' ')
-    .replace(/[\r\n]+/g, ' ')
-    .replace(/\.{2,}/g, '.')
-    .replace(/\s+/g, ' ')
-    .trim();
-  if (!cleaned) return 'Open for registration on harfordmusicandarts.com.';
-  if (cleaned.length <= 135) return cleaned;
-  const cut = cleaned.slice(0, 132).replace(/\s+\S*$/, '').replace(/[.,;:\-–—]+$/, '');
-  return `${cut}…`;
+  // Split into paragraphs, removing Wix ***HEADING*** markers and boilerplate
+  const paragraphs = raw
+    .split(/\r?\n\s*\r?\n/)
+    .map((p) =>
+      p
+        .replace(/\*{2,}[^*]+\*{2,}/g, '')
+        .replace(/^who\s+is\s+this\s+for\?\s*/i, '')
+        .replace(/,\s*NO EXCEPTIONS(?:\s+AT\s+ALL)?/gi, '')
+        .replace(/[\r\n]+/g, ' ')
+        .replace(/\.{2,}/g, '.')
+        .replace(/\s+/g, ' ')
+        .trim()
+    )
+    .filter(
+      (p) =>
+        p &&
+        !/^(faqs?:|payment plans|full refund|harford music and arts has|\*please add|rehearsals?:|show week|class begins|dress rehearsal|this class needs)/i.test(
+          p
+        )
+    );
+
+  if (!paragraphs.length) {
+    return 'Open for registration on harfordmusicandarts.com.';
+  }
+
+  // Gather complete sentences from the first 2 meaningful paragraphs
+  const candidateSentences = [];
+  for (const p of paragraphs.slice(0, 2)) {
+    const withPeriod = /[.!?]$/.test(p) ? p : `${p}.`;
+    const parts = withPeriod.match(/[^.!?]+[.!?]+/g) || [withPeriod];
+    for (const part of parts) {
+      const s = part.trim();
+      if (s) {
+        candidateSentences.push(s);
+      }
+    }
+  }
+
+  if (!candidateSentences.length) {
+    return 'Open for registration on harfordmusicandarts.com.';
+  }
+
+  // Assemble complete sentences that fit cleanly without mid-sentence truncation
+  let out = candidateSentences[0];
+  for (let i = 1; i < candidateSentences.length; i++) {
+    const next = `${out} ${candidateSentences[i]}`;
+    if (next.length <= 165) {
+      out = next;
+    } else {
+      break;
+    }
+  }
+
+  // If even a single sentence is extraordinarily long, gently trim cleanly
+  if (out.length > 175) {
+    out = `${out.slice(0, 170).replace(/\s+\S*$/, '').replace(/[.,;:\-–—]+$/, '')}…`;
+  }
+  return out;
 }
 
 async function syncEvents() {
@@ -242,6 +302,7 @@ async function syncEnrollments() {
 
       enrollments.push({
         title,
+        badge: extractAudienceBadge(rawDesc),
         description: cleanClassDescription(rawDesc),
         image,
         url,
@@ -266,8 +327,8 @@ function renderEventsHtml(shows) {
   const cards = shows
     .map((s) => {
       const imgTag = s.image
-        ? `              <img src="${escapeHtml(s.image)}" alt="${escapeHtml(s.title)}" loading="lazy" />`
-        : `              <img src="assets/hero-choir.jpg" alt="${escapeHtml(s.title)}" loading="lazy" />`;
+        ? `              <img src="${escapeHtml(s.image)}" alt="${escapeHtml(s.title)}" width="640" height="360" loading="lazy" />`
+        : `              <img src="assets/hero-choir.jpg" alt="${escapeHtml(s.title)}" width="640" height="360" loading="lazy" />`;
       const btnLabel = s.showtimesCount > 1 ? 'View Showtimes &amp; Tickets' : 'Event Details &amp; Tickets';
       return `          <article class="content-card">
             <div class="card-media card-media-wide">
@@ -294,14 +355,15 @@ function renderEnrollmentsHtml(enrollments) {
   const items = enrollments
     .map((c) => {
       const imgHtml = c.image
-        ? `            <div class="enroll-thumb"><img src="${escapeHtml(c.image)}" alt="${escapeHtml(c.title)}" loading="lazy" /></div>\n`
+        ? `            <div class="enroll-thumb"><img src="${escapeHtml(c.image)}" alt="${escapeHtml(c.title)}" width="256" height="160" loading="lazy" /></div>\n`
         : '';
+      const badgeLabel = c.badge && c.badge !== 'Now Enrolling' ? `${c.badge} · Now Enrolling` : 'Now Enrolling';
       return `          <a class="enroll-card" href="${escapeHtml(c.url)}" target="_blank" rel="noopener noreferrer">
 ${imgHtml}            <div class="enroll-copy">
-              <span class="enroll-badge">Now Enrolling &middot; .com</span>
+              <span class="enroll-badge">${escapeHtml(badgeLabel)}</span>
               <h4>${escapeHtml(c.title)}</h4>
               <p>${escapeHtml(c.description)}</p>
-              <span class="enroll-cta">Register on harfordmusicandarts.com &rarr;</span>
+              <span class="enroll-cta">View Details &amp; Register &rarr;</span>
             </div>
           </a>`;
     })
@@ -310,7 +372,7 @@ ${imgHtml}            <div class="enroll-copy">
   return `        <div class="enrolling-panel">
           <div class="enrolling-head">
             <div>
-              <p class="eyebrow eyebrow-blue">Live from harfordmusicandarts.com</p>
+              <p class="eyebrow eyebrow-blue">Now Open on harfordmusicandarts.com</p>
               <h3>Currently Open Plays, Musicals &amp; Clubs</h3>
             </div>
             <a class="btn btn-secondary btn-sm" href="${BASE_URL}/classes" target="_blank" rel="noopener noreferrer">View All Open Classes</a>

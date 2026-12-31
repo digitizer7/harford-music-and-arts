@@ -35,43 +35,50 @@
   "enrollments": [
     {
       "title": "The Lightning Thief - Full Musical",
-      "description": "This musical is for grades 8-12, NO EXCEPTIONS AT ALL. Limited to the first 21 registrations. Rehearsals: Most Tuesdays and…",
+      "badge": "Grades 8–12",
+      "description": "This musical is for grades 8-12. Limited to the first 21 registrations.",
       "image": "https://static.wixstatic.com/media/78cdf2_d863732fd20e46b88b7ee87b83d48076~mv2.jpeg/v1/fit/w_450,h_316,al_c,q_80/78cdf2_d863732fd20e46b88b7ee87b83d48076~mv2.jpeg",
       "url": "https://www.harfordmusicandarts.com/service-page/the-lightning-thief-full-musical"
     },
     {
       "title": "The Lightning Thief - Youth Edition",
-      "description": "This musical is for grades 4-7, NO EXCEPTIONS AT ALL. Limited to the first 21 registrations. This is a one-act adaptation of the…",
+      "badge": "Grades 4–7",
+      "description": "This musical is for grades 4-7. Limited to the first 21 registrations. This is a one-act adaptation of the full musical.",
       "image": "https://static.wixstatic.com/media/78cdf2_b94d7e03b2ed412bb53031526e00c503~mv2.jpg/v1/fit/w_1520,h_1070,al_c,q_85/78cdf2_b94d7e03b2ed412bb53031526e00c503~mv2.jpg",
       "url": "https://www.harfordmusicandarts.com/service-page/the-lightning-thief-youth-edition"
     },
     {
       "title": "The Jungle Book Kids",
-      "description": "This musical is for grades 1-5. All experience levels welcome. Limited to the first 30 registrations. For this age group, we will…",
+      "badge": "Grades 1–5",
+      "description": "This musical is for grades 1-5. All experience levels welcome. Limited to the first 30 registrations.",
       "image": "https://static.wixstatic.com/media/78cdf2_ce7dfee6bb294a1cac1e565c03409b77~mv2.jpg/v1/fit/w_920,h_430,al_c,q_85/78cdf2_ce7dfee6bb294a1cac1e565c03409b77~mv2.jpg",
       "url": "https://www.harfordmusicandarts.com/service-page/the-jungle-book-kids"
     },
     {
       "title": "Improv Club Session 7",
-      "description": "This club is for students in middle or high school. All experience levels welcome. Limited to 12 registrations. Improvisation is…",
+      "badge": "Middle & High School",
+      "description": "This club is for students in middle or high school. All experience levels welcome. Limited to 12 registrations.",
       "image": "https://static.wixstatic.com/media/78cdf2_c045e7e19873412fa080629f275cc553~mv2.jpg/v1/fit/w_1080,h_1080,al_c,q_85/78cdf2_c045e7e19873412fa080629f275cc553~mv2.jpg",
       "url": "https://www.harfordmusicandarts.com/service-page/improv-club-session-7"
     },
     {
       "title": "A Wrinkle In Time",
-      "description": "Limited cast for grades 4-12, intended for intermediate to advanced actors. Limited to the first 25 registrations. This production…",
+      "badge": "Grades 4–12",
+      "description": "Limited cast for grades 4-12, intended for intermediate to advanced actors. Limited to the first 25 registrations.",
       "image": "https://static.wixstatic.com/media/78cdf2_3e80a21ebc5c42479429b0267120c64e~mv2.png/v1/fit/w_1672,h_941,al_c/78cdf2_3e80a21ebc5c42479429b0267120c64e~mv2.png",
       "url": "https://www.harfordmusicandarts.com/service-page/a-wrinkle-in-time"
     },
     {
       "title": "Junior Theater Production - Spring 2027",
-      "description": "Who is this for? 3rd - 12th Graders who are ready for an introduction to productions. Students should be beginner to intermediate…",
+      "badge": "Grades 3–12",
+      "description": "3rd - 12th Graders who are ready for an introduction to productions. Students should be beginner to intermediate actors in skill and experience.",
       "image": "https://static.wixstatic.com/media/78cdf2_1231f922775e494799d26d6ed35a722d~mv2.jpg/v1/fit/w_1200,h_628,al_c,q_85/78cdf2_1231f922775e494799d26d6ed35a722d~mv2.jpg",
       "url": "https://www.harfordmusicandarts.com/service-page/junior-theater-production-spring-2027"
     },
     {
       "title": "Little Theater Troupe - Spring 2027",
-      "description": "Who is this for? Homeschool Kindergarten - 2nd Graders Kids will learn the basics of acting, theater, and movement through fun…",
+      "badge": "Homeschool K–2",
+      "description": "Homeschool Kindergarten - 2nd Graders. Kids will learn the basics of acting, theater, and movement through fun activities, games, crafts, and play.",
       "image": "https://static.wixstatic.com/media/78cdf2_4112edfa51ab48d284a5003bccaee0df~mv2.jpg/v1/fit/w_1200,h_628,al_c,q_85/78cdf2_4112edfa51ab48d284a5003bccaee0df~mv2.jpg",
       "url": "https://www.harfordmusicandarts.com/service-page/little-theater-troupe-spring-2027"
     }
