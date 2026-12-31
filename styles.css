@@ -627,6 +627,15 @@ a {
   transform: translateY(-2px);
 }
 
+.tier-tag {
+  font-family: var(--font-heading);
+  font-size: 0.68rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--slate-subtle);
+}
+
 .tier-name {
   font-family: var(--font-heading);
   font-size: 0.95rem;
@@ -646,6 +655,16 @@ a {
   font-size: 0.86rem;
   color: var(--slate-light);
   line-height: 1.45;
+}
+
+.sponsor-footnote {
+  margin-top: -10px;
+  margin-bottom: 24px;
+  text-align: center;
+  font-size: 0.88rem;
+  color: var(--slate-subtle);
+  max-width: 760px;
+  margin-inline: auto;
 }
 
 .disclosure-note {
